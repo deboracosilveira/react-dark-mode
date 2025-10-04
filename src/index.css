@@ -1,13 +1,25 @@
+:root {
+  --bg-color: #fff;
+  --text-color: #34374c;
+  --icon-color: #34374c;
+}
+
+[data-theme='dark'] {
+  --bg-color: #34374c;
+  --text-color: #fff;
+  --icon-color: #ffbf2f;
+}
+
 html,
 body {
-  background-color: #fff;
+  background-color: var(--bg-color);
   height: 100%;
   margin: 0;
   padding: 0;
 }
 
 body {
-  color: #34374c;
+  color: var(--text-color);
   font-family: 'Helvetica Neue', sans-serif;
   font-size: 16px;
   font-smooth: always;

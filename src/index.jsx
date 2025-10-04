@@ -4,12 +4,15 @@ import { BrowserRouter } from 'react-router-dom'
 
 import './index.css'
 import { App } from './app'
+import { ThemeProvider } from './ThemeContext'
 
 const container = document.getElementById('root')
 const root = createRoot(container)
 
 root.render(
-  <BrowserRouter>
-    <App />
-  </BrowserRouter>,
+  <ThemeProvider>
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>
+  </ThemeProvider>,
 )
