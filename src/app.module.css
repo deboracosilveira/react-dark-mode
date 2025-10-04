@@ -1,7 +1,7 @@
 .app {
-  background: #fff;
+  background: var(--bg-color);
   box-sizing: border-box;
-  color: #34374c;
+  color: var(--text-color);
   min-height: 100%;
   padding: 40px 80px;
   transition:

@@ -25,7 +25,17 @@
 .button {
   background: none;
   border: none;
+  color: var(--icon-color);
   cursor: pointer;
   margin-left: 20px;
   outline: none;
+  transition: transform 0.2s ease;
+}
+
+.button:hover {
+  transform: scale(1.1);
+}
+
+.button:active {
+  transform: scale(0.95);
 }
